@@ -28,3 +28,13 @@ That's important to note: any sounds you play will be played at the same time, u
 ```
 
 ...that's a kick and clap, with a beat rest, then a kick, then a beat rest, then finally a kick. 
+
+There are lots of other rests:
+
+```
+(-1-) (-1/2-) (-1/4-) (-1/8-) (-1/16-) (-1/32-)
+(-1/3-) (-2/3-)
+(-1/5-)
+```
+
+Or you can define your own like this: `(-pause- 1/9)`
