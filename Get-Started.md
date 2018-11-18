@@ -7,5 +7,4 @@
 5. Extract the ZIP file to your Desktop
 6. Open `heart1.rkt` in DrRacket and run it.
 
-Find out more by looking at the other examples, or take a look at one of the Racket tutorials:
-https://docs.racket-lang.org/quick/index.html
+Next take a look at [[First Beats]].
