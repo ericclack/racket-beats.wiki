@@ -6,4 +6,20 @@ Everything on this page should be typed into the Racket Interactions window:
 (kick)
 ```
 
-You should hear a kick drum. 
+...you should hear a kick drum. 
+
+```
+(clap)
+```
+
+...and now a clap.
+
+```
+(kick)(clap)
+```
+
+...now you hear the kick and the clap *played at the same time*. That's important to note: any sounds you play will be played at the same time, unless you specify a pause. How do you do that?
+
+```
+(kick)(clap)(-1-)(kick)(-1-)(kick)
+```
