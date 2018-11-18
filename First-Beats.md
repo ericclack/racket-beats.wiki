@@ -23,6 +23,8 @@ Type this:
 
 That's important to note: any sounds you play will be played at the same time, unless you specify a pause. How do you do that?
 
+## Pauses or rests
+
 ```
 (kick)(clap)(-1-)(kick)(-1-)(kick)
 ```
@@ -38,3 +40,30 @@ There are lots of other rests:
 ```
 
 Or you can define your own like this: `(-pause- 1/9)`
+
+## Loops
+
+You can repeat your beats using some simple functions. Try this:
+
+```
+(4-times (kick) (-1-) (clap) (-1-))
+```
+
+Notice what happens if you forget the final rest:
+
+```
+(4-times (kick) (-1-) (clap) (-1-))
+```
+...the final beat runs into the next kick and they get played together. 
+
+As well as `(2-times)` `(3-times)` `(4-times)` `(8-times)` you can also repeat any number of times like this:
+
+```(repeat 5 (hh) (-1/4-))```
+
+## Beats per minute 
+
+Change the speed of your patterns with the `bpm` function:
+
+```
+(bpm 90)
+```
