@@ -1,25 +1,30 @@
 Once you have Racket installed and have downloaded this repository you are ready to create some sounds. 
 
+Open the file `start-here.rkt` first and hit the green Run button, this loads in the code. 
+
 Everything on this page should be typed into the Racket Interactions window. On my install that's the window at the bottom of the screen, on yours it might be on the right. It has a welcome message and a `>` prompt.
+
+Type this:
 
 ```
 (kick)
 ```
-
 ...you should hear a kick drum. 
 
 ```
 (clap)
 ```
-
 ...and now a clap.
 
 ```
 (kick)(clap)
 ```
+...now you hear the kick and the clap *played at the same time*. 
 
-...now you hear the kick and the clap *played at the same time*. That's important to note: any sounds you play will be played at the same time, unless you specify a pause. How do you do that?
+That's important to note: any sounds you play will be played at the same time, unless you specify a pause. How do you do that?
 
 ```
 (kick)(clap)(-1-)(kick)(-1-)(kick)
 ```
+
+...that's a kick and clap, with a beat rest, then a kick, then a beat rest, then finally a kick. 
